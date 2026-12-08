@@ -1,3 +1,9 @@
+/* A.Srinath
+   15/11/2026
+   Description : The MP3 Tag Reader and Editor is a C programming project that allows users to read, display, and edit ID3 metadata from MP3 audio files.
+   It uses file handling concepts to access MP3 files in binary mode and provides options to view and modify individual tags.   
+*/   
+
 #include <stdio.h>
 #include <string.h>
 #include "view.h"
